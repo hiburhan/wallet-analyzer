@@ -1,0 +1,5 @@
+requests>=2.31.0
+psycopg2-binary>=2.9.9
+redis>=5.0.0
+orjson>=3.9.0       # optional: 2-4x faster JSON
+networkx>=3.2       # optional: wallet graph analysis
